@@ -3,7 +3,7 @@
 export const links = {
   email: 'gozdekacar02@gmail.com',
   github: 'https://github.com/gozdekcr',
-  linkedin: 'https://www.linkedin.com/in/gözde-kacar-227a38322?',
+  linkedin: 'https://www.linkedin.com/in/gozde-kacar/',
 }
 
 export const navItems = [
@@ -12,7 +12,6 @@ export const navItems = [
   { id: 'projects', label: 'Projects' },
   { id: 'experience', label: 'Experience' },
   { id: 'learning', label: 'Learning' },
-  { id: 'contact', label: 'Contact' },
 ]
 
 export const hero = {
