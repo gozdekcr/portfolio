@@ -11,13 +11,28 @@
 //   role        my role on the project
 //   cover       generated pixel-art cover: { from, to, sprite }
 //               sprite = one of: json, message, audio, component, coffee,
-//               terminal, classes, bars (see src/components/projects/pixelArt.js)
+//               terminal, classes, bars, cat (see src/components/projects/pixelArt.js)
 //   image       optional real screenshot, relative to /public,
 //               e.g. 'projects/blur-cafe.png'. Leave null to use the generated cover.
 
 export const filters = ['All', 'AI', 'Python', 'Java', 'Web']
 
 export const projects = [
+  {
+    slug: 'karamel-hub',
+    title: 'Karamel Hub',
+    description:
+      'A study & productivity app for studying together from different places, with link-joined study rooms and a cat companion.',
+    categories: ['Web'],
+    tags: ['React', 'TypeScript', 'Supabase'],
+    details:
+      "A study and productivity app for university students who study together from different places. You track your study sessions with a timer, and every room you join shows its members' study time in real time. Rooms are created and shared with a link. Karamel, a cat companion modeled on my own cat, makes it more fun: more cats and cosmetics unlock as you keep studying. I'm building it in phases, with a strong focus on clean architecture and documentation.",
+    role: 'Solo project',
+    status: 'In progress',
+    github: 'https://github.com/gozdekcr/karamel-hub',
+    cover: { from: '#FFD9B0', to: '#9047FF', sprite: 'cat' },
+    image: null,
+  },
   {
     slug: 'structured-data-extraction',
     title: 'AI-Powered Structured Data Extraction',

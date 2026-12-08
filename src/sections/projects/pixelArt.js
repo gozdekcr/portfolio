@@ -13,6 +13,7 @@ export const PALETTE = {
   o: '#FF9EC7', // accent pink
   g: '#7FE3B0', // accent green
   b: '#8B5E4A', // coffee
+  c: '#F2A65A', // caramel (Karamel the cat)
 }
 
 function sprite(draw) {
@@ -153,6 +154,26 @@ export const SPRITES = {
     rect(11, 13, 14, 13, 'k')
     px(1, 12, 'w'); px(11, 12, 'w')
   }),
+
+  // Karamel the cat
+  cat: [
+    '................',
+    '..kk........kk..',
+    '..kck......kck..',
+    '..kcok....kock..',
+    '..kccckkkkccck..',
+    '.kcccccccccccck.',
+    '.kcccccccccccck.',
+    '.kcckkcccckkcck.',
+    '.kcckwcccckwcck.',
+    '.kcccccccccccck.',
+    '.koccccooccccok.',
+    '.kcccckcckcccck.',
+    '.kccccckkccccck.',
+    '..kcccccccccck..',
+    '...kkkkkkkkkk...',
+    '................',
+  ],
 
   // sorting bars
   bars: sprite(({ rect }) => {
