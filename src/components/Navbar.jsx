@@ -18,10 +18,9 @@ function Logo() {
       <img
         src={avatarSrc}
         alt=""
-        width={42}
-        height={56}
-        className="h-14 w-[42px] rounded-[12px] bg-[#45375f] object-contain shadow-sm ring-2 ring-white"
-        style={{ imageRendering: 'pixelated' }}
+        width={52}
+        height={52}
+        className="size-[52px] rounded-[14px] object-cover shadow-sm ring-2 ring-white"
       />
     </a>
   )
