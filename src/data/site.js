@@ -17,8 +17,8 @@ export const navItems = [
 export const hero = {
   label: 'Computer Engineering Student',
   headline: ["Hello! I'm", 'Gözde'],
-  cta: { label: 'My Works', href: '#projects' },
-  text: 'I build products and keep sharpening my skills in AI, backend development and data science.',
+  cta: { label: 'My Work', href: '#projects' },
+  text: "I build tools with AI and Python, and I'm learning backend development and data science.",
   image: 'images/hero-illustration.webp', // relative to /public
   imageAlt:
     'Pixel-art illustration of Gözde coding at a cozy desk with three monitors, a plant, books and a sleeping orange cat',
@@ -26,13 +26,13 @@ export const hero = {
 
 export const about = {
   intro:
-    "I'm a second-year Computer Engineering student at Muğla Sıtkı Koçman University, in the English-medium program. I learn best by building, especially AI-powered tools that turn messy information into something clean and useful.",
+    "I'm a second-year Computer Engineering student at Muğla Sıtkı Koçman University, in the English-medium program. I learn best by building, especially AI tools that turn messages, transcripts and documents into structured data.",
   avatar: 'images/avatar.png', // relative to /public
-  avatarAlt: 'Pixel-art portrait of Gözde with long dark hair and round glasses',
+  avatarAlt: 'Illustrated portrait of Gözde with long brown hair',
   // `icon` is a lucide-react icon name (see src/components/Icon.jsx)
   interests: [
     { icon: 'Bot', title: 'AI-powered tools', text: 'LLMs that structure data' },
-    { icon: 'Workflow', title: 'Automation', text: 'Less repetitive work' },
+    { icon: 'Workflow', title: 'Automation', text: 'Scripts that cut repetitive work' },
     { icon: 'Server', title: 'Exploring backend', text: 'APIs and databases' },
     { icon: 'ChartLine', title: 'Data science', text: 'My long-term path' },
     { icon: 'Palette', title: 'Design & UI', text: 'Figma and clean interfaces' },

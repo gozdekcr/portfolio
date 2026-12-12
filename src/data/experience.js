@@ -20,9 +20,9 @@ export const experience = [
     note: 'UK-based PropTech',
     period: 'June 2026 – Present',
     points: [
-      'Led the "Plaud Transcript Retrieval" team mission: voice transcripts → CRM → automated proposal letters',
-      'Building an AI-powered structured data extraction POC',
-      'Figma and design optimization work alongside the design team',
+      'Led the "Plaud Transcript Retrieval" team mission, a pipeline that turns voice transcripts into CRM records and automated proposal letters',
+      'Building a proof of concept that uses an LLM to extract structured data from unstructured text',
+      'Working with the design team on Figma files and design optimization',
     ],
   },
 ]

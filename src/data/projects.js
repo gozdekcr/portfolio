@@ -26,7 +26,7 @@ export const projects = [
     categories: ['Web'],
     tags: ['React', 'TypeScript', 'Supabase'],
     details:
-      "A study and productivity app for university students who study together from different places. You track your study sessions with a timer, and every room you join shows its members' study time in real time. Rooms are created and shared with a link. Karamel, a cat companion modeled on my own cat, makes it more fun: more cats and cosmetics unlock as you keep studying. I'm building it in phases, with a strong focus on clean architecture and documentation.",
+      "A study and productivity app for university students who study together from different places. You track your study sessions with a timer, and every room you join shows its members' study time in real time. Rooms are created and shared with a link. Karamel, a cat companion modeled on my own cat, keeps you company, and more cats and cosmetics unlock as you keep studying. I'm building it in phases and write the architecture and documentation before the code.",
     role: 'Solo project',
     status: 'In progress',
     github: 'https://github.com/gozdekcr/karamel-hub',
@@ -41,7 +41,7 @@ export const projects = [
     categories: ['AI', 'Python'],
     tags: ['Python', 'OpenAI API', 'JSON Schema', 'Streamlit'],
     details:
-      'Built as an individual mission during my internship at Iceberg Digital. The engine takes unstructured text such as customer messages, call transcripts or OCR output and returns validated JSON, with a confidence score for every extracted field. Each extraction type is defined as a JSON Schema, so supporting a new document type means writing a schema, not changing the core code. A Streamlit interface makes it easy to try schemas and review the results.',
+      'Built as an individual mission during my internship at Iceberg Digital. The engine takes unstructured text such as customer messages, call transcripts or OCR output and returns validated JSON, with a confidence score for every extracted field. Each extraction type is defined as a JSON Schema, so supporting a new document type means writing a schema, not changing the core code. I added a Streamlit interface for trying schemas and reviewing the results.',
     role: 'Intern developer (individual mission)',
     status: 'Internship',
     github: null,
@@ -56,7 +56,7 @@ export const projects = [
     categories: ['AI', 'Python'],
     tags: ['Python', 'LLM API', 'JSON'],
     details:
-      'Estate agents receive customer messages in every shape and size. This tool reads a message and pulls out the fields a CRM needs, flagging each one with a confidence level so uncertain values can be checked by a person before they are saved.',
+      'Estate agents get customer messages written in many different ways. This tool reads a message and pulls out the fields a CRM needs, flagging each one with a confidence level so a person can check uncertain values before they are saved.',
     role: 'Solo project',
     status: 'Live',
     github: 'https://github.com/gozdekcr/message-to-crm-extractor',
@@ -71,7 +71,7 @@ export const projects = [
     categories: ['AI'],
     tags: ['AI', 'Transcripts', 'CRM', 'Automation'],
     details:
-      "I led the team on this mission during my internship at Iceberg Digital. The pipeline retrieves voice-recording transcripts, extracts the information that matters into CRM records, and uses it to generate proposal letters automatically, so agents don't have to retype what was said in a meeting.",
+      "I led the team on this mission during my internship at Iceberg Digital. The pipeline retrieves voice-recording transcripts, extracts the key details into CRM records, and uses it to generate proposal letters automatically, so agents don't have to retype what was said in a meeting.",
     role: 'Team lead',
     status: 'Internship',
     github: null,

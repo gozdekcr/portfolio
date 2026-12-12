@@ -22,7 +22,7 @@ export const events = [
   {
     title: 'Huawei × SphereTech Data Science Bootcamp',
     badge: 'Bootcamp',
-    text: 'Weekly lessons + Huawei Cloud labs.',
+    text: 'Weekly lessons and hands-on Huawei Cloud labs.',
     icon: 'Cloud',
   },
 ]
