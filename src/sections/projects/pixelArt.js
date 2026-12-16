@@ -155,6 +155,26 @@ export const SPRITES = {
     px(1, 12, 'w'); px(11, 12, 'w')
   }),
 
+  // piggy bank with a coin
+  pig: [
+    '.....kkk........',
+    '....kyyyk.......',
+    '....kywyk.......',
+    '....kyyyk.k.....',
+    '.....kkk.kok....',
+    '.....kkkkko.....',
+    '...kkkkkookk....',
+    'kkkooooooooookkk',
+    'k.koooooookoowok',
+    '.koooooooooookkk',
+    '..koooooowoooook',
+    '..kooooooooookkk',
+    '...kkoooookk....',
+    '.....kkkkk......',
+    '...kk....kk.....',
+    '................',
+  ],
+
   // Karamel the cat
   cat: [
     '................',

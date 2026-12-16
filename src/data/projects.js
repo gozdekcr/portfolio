@@ -7,17 +7,34 @@
 //   tags        tech tags shown under the gallery
 //   status      'Live' | 'In progress' | 'Internship'
 //   github      full URL, or null when there is no public repo
+//   live        optional URL of the deployed app
 //   details     longer summary shown in the detail view (click a card)
 //   role        my role on the project
 //   cover       generated pixel-art cover: { from, to, sprite }
 //               sprite = one of: json, message, audio, component, coffee,
-//               terminal, classes, bars, cat (see src/components/projects/pixelArt.js)
+//               terminal, classes, bars, cat, pig (see src/components/projects/pixelArt.js)
 //   image       optional real screenshot, relative to /public,
 //               e.g. 'projects/blur-cafe.png'. Leave null to use the generated cover.
 
 export const filters = ['All', 'AI', 'Python', 'Java', 'Web']
 
 export const projects = [
+  {
+    slug: 'pocky-app',
+    title: 'Pocky',
+    description:
+      'A budget app for students who want to save, with a weekly spending target tracked on a contribution-style grid.',
+    categories: ['Web'],
+    tags: ['React', 'Vite', 'Recharts', 'Vercel'],
+    details:
+      'A personal finance app for students trying to save money. You log income and expenses, set a weekly spending target, and every week becomes one square on a grid like GitHub contributions, so you can see at a glance which weeks you stayed on budget. It works in Turkish lira, has a Turkish and English interface, and is live on Vercel. I built it during the NEXA Fellowship: I write the prompts and project rules, and Claude Code writes the code.',
+    role: 'Solo project',
+    status: 'Live',
+    github: 'https://github.com/gozdekcr/pocky-app',
+    live: 'https://pocky-app.vercel.app',
+    cover: { from: '#FFE3EE', to: '#4682B4', sprite: 'pig' },
+    image: null,
+  },
   {
     slug: 'karamel-hub',
     title: 'Karamel Hub',

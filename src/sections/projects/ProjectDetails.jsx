@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowUpRight, Maximize2 } from 'lucide-react'
+import { ArrowUpRight, Globe, Maximize2 } from 'lucide-react'
 import { GithubIcon } from '../../components/icons'
 
 export const statusStyle = {
@@ -57,6 +57,23 @@ export default function ProjectDetails({ project, index, total, onOpen }) {
                 <Maximize2 size={16} aria-hidden />
                 View details
               </button>
+            {project.live && (
+              <a
+                href={project.live}
+                target="_blank"
+                rel="noreferrer"
+                className="pill group bg-white px-5 py-2.5 text-ink hover:-translate-y-0.5 hover:bg-lav-soft"
+              >
+                <Globe size={18} aria-hidden />
+                Live app
+                <ArrowUpRight
+                  size={16}
+                  aria-hidden
+                  className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                />
+                <span className="sr-only">(opens in a new tab)</span>
+              </a>
+            )}
             {project.github && (
               <a
                 href={project.github}

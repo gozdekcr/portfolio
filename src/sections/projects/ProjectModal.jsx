@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { createPortal } from 'react-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowUpRight, X } from 'lucide-react'
+import { ArrowUpRight, Globe, X } from 'lucide-react'
 import { GithubIcon } from '../../components/icons'
 import ProjectCover from './ProjectCover'
 import { statusStyle } from './ProjectDetails'
@@ -123,22 +123,43 @@ function Dialog({ project, onClose }) {
             </div>
           </dl>
 
-          {project.github && (
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noreferrer"
-              className="pill-brand group mt-7 px-5 py-2.5 hover:-translate-y-0.5"
-            >
-              <GithubIcon size={18} />
-              View on GitHub
-              <ArrowUpRight
-                size={16}
-                aria-hidden
-                className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-              />
-              <span className="sr-only">(opens in a new tab)</span>
-            </a>
+          {(project.live || project.github) && (
+            <div className="mt-7 flex flex-wrap gap-3">
+              {project.live && (
+                <a
+                  href={project.live}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="pill-brand group px-5 py-2.5 hover:-translate-y-0.5"
+                >
+                  <Globe size={18} aria-hidden />
+                  Live app
+                  <ArrowUpRight
+                    size={16}
+                    aria-hidden
+                    className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  />
+                  <span className="sr-only">(opens in a new tab)</span>
+                </a>
+              )}
+              {project.github && (
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="pill-brand group px-5 py-2.5 hover:-translate-y-0.5"
+                >
+                  <GithubIcon size={18} />
+                  View on GitHub
+                  <ArrowUpRight
+                    size={16}
+                    aria-hidden
+                    className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  />
+                  <span className="sr-only">(opens in a new tab)</span>
+                </a>
+              )}
+            </div>
           )}
         </div>
       </motion.div>
