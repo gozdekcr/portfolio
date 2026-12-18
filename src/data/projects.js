@@ -23,11 +23,11 @@ export const projects = [
     slug: 'pocky-app',
     title: 'Pocky',
     description:
-      'A budget app for students who want to save, with a weekly spending target tracked on a contribution-style grid.',
+      'A budget app for students who want to save. You set a weekly or monthly spending target and see each period on a contribution-style grid.',
     categories: ['Web'],
-    tags: ['React', 'Vite', 'Recharts', 'Vercel'],
+    tags: ['React', 'Vite', 'i18next', 'Recharts', 'Vercel'],
     details:
-      'A personal finance app for students trying to save money. You log income and expenses, set a weekly spending target, and every week becomes one square on a grid like GitHub contributions, so you can see at a glance which weeks you stayed on budget. It works in Turkish lira, has a Turkish and English interface, and is live on Vercel. I built it during the NEXA Fellowship: I write the prompts and project rules, and Claude Code writes the code.',
+      "A personal finance app for students who lose track of where their money goes. You set a weekly or monthly spending target, and each week or month becomes a square on a grid like GitHub's contribution graph: green if you stayed under the target, gray if you went over. It also has savings jars with their own targets and dates, a \"What if I buy it?\" card that shows how many days a purchase delays your goal, a simulator for planning expenses without touching your real balance, subscriptions and monthly reports. It works in Turkish and English, has a dark mode, and keeps all data in the browser with no sign-up. I built it during the NEXA Fellowship. I wrote the plan, the prompts and CLAUDE.md, and Claude Code wrote the code.",
     role: 'Solo project',
     status: 'Live',
     github: 'https://github.com/gozdekcr/pocky-app',
