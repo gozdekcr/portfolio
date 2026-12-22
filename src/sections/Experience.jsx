@@ -1,5 +1,6 @@
 import { useRef } from 'react'
 import { motion, useScroll, useSpring } from 'framer-motion'
+import { ArrowUpRight } from 'lucide-react'
 import { experience } from '../data/experience'
 import { Container, SectionHeading, spring } from '../components/ui'
 
@@ -82,6 +83,27 @@ export default function Experience() {
                         </li>
                       ))}
                     </ul>
+                  )}
+                  {item.links?.length > 0 && (
+                    <div className="mt-5 flex flex-wrap gap-2">
+                      {item.links.map((link) => (
+                        <a
+                          key={link.href}
+                          href={link.href}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="pill group bg-lav-soft px-4 py-1.5 text-sm font-bold text-brand-deep hover:-translate-y-0.5 hover:bg-[#e2d4ff]"
+                        >
+                          {link.label}
+                          <ArrowUpRight
+                            size={14}
+                            aria-hidden
+                            className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                          />
+                          <span className="sr-only">(opens in a new tab)</span>
+                        </a>
+                      ))}
+                    </div>
                   )}
                 </motion.article>
               </li>

@@ -1,4 +1,5 @@
 // Timeline entries, oldest first (top) → newest last (bottom).
+// `links` (optional): [{ label, href }] shown as small buttons under the points.
 
 export const experience = [
   {
@@ -23,6 +24,19 @@ export const experience = [
       'Led the "Plaud Transcript Retrieval" team mission, a pipeline that turns voice transcripts into CRM records and automated proposal letters',
       'Building a proof of concept that uses an LLM to extract structured data from unstructured text',
       'Working with the design team on Figma files and design optimization',
+    ],
+  },
+  {
+    org: 'clipboardline',
+    role: 'Open Source Contributor',
+    period: 'Nov 2026',
+    points: [
+      'Found and reported a bug (#302), which the maintainer confirmed and fixed',
+      'My PR #308 adding Windows quick-start docs was merged',
+    ],
+    links: [
+      { label: 'Issue #302', href: 'https://github.com/orkunisitmak/clipboardline/issues/302' },
+      { label: 'PR #308', href: 'https://github.com/orkunisitmak/clipboardline/pull/308' },
     ],
   },
 ]
