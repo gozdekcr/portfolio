@@ -12,13 +12,28 @@
 //   role        my role on the project
 //   cover       generated pixel-art cover: { from, to, sprite }
 //               sprite = one of: json, message, audio, component, coffee,
-//               terminal, classes, bars, cat, pig, podium (see src/components/projects/pixelArt.js)
+//               terminal, classes, bars, cat, pig, podium, sushi (see src/components/projects/pixelArt.js)
 //   image       optional real screenshot, relative to /public,
 //               e.g. 'projects/blur-cafe.png'. Leave null to use the generated cover.
 
 export const filters = ['All', 'AI', 'Python', 'Java', 'Web']
 
 export const projects = [
+  {
+    slug: 'yolo-photo-detection',
+    title: 'YOLO Photo Detection',
+    description:
+      'A ready-made YOLO model run on 11 of my own photos, to see what it finds, what it gets wrong and how the confidence threshold changes the results.',
+    categories: ['AI', 'Python'],
+    tags: ['Python', 'YOLOv8', 'supervision', 'OpenCV'],
+    details:
+      "My first image processing project. I ran a pretrained YOLOv8n model on 11 of my own photos at three confidence thresholds. Going from 0.1 to 0.6 cut the detections from 85 to 24. That removed most of the wrong labels, but some correct ones went too. The model called my sushi a donut with 63% confidence, because sushi is not one of the 80 objects it knows. I also counted only the cats: it found 3 of the 5. The README goes through the mistakes and why I think they happened.",
+    role: 'Solo project',
+    status: 'Live',
+    github: 'https://github.com/gozdekcr/yolo-photo-detection',
+    cover: { from: '#B99AFF', to: '#2A0E5C', sprite: 'sushi' },
+    image: null,
+  },
   {
     slug: 'model-comparison',
     title: 'Model Comparison',

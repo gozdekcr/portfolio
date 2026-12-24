@@ -155,6 +155,26 @@ export const SPRITES = {
     px(1, 12, 'w'); px(11, 12, 'w')
   }),
 
+  // sushi inside a detection box
+  sushi: [
+    'yyyy........yyyy',
+    'y..............y',
+    'y..............y',
+    '................',
+    '...kkkkkkkkkk...',
+    '..kccwccwccwck..',
+    '.kccwccwccwccck.',
+    '.kcwccwccwccwck.',
+    '.kkkkkkkkkkkkkk.',
+    '.kwwwwwwwwwwwwk.',
+    '.kwwlwwwlwwwlwk.',
+    '..kkkkkkkkkkkk..',
+    '................',
+    'y..............y',
+    'y..............y',
+    'yyyy........yyyy',
+  ],
+
   // podium (model comparison)
   podium: [
     '.......yy.......',
