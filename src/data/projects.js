@@ -12,13 +12,28 @@
 //   role        my role on the project
 //   cover       generated pixel-art cover: { from, to, sprite }
 //               sprite = one of: json, message, audio, component, coffee,
-//               terminal, classes, bars, cat, pig (see src/components/projects/pixelArt.js)
+//               terminal, classes, bars, cat, pig, podium (see src/components/projects/pixelArt.js)
 //   image       optional real screenshot, relative to /public,
 //               e.g. 'projects/blur-cafe.png'. Leave null to use the generated cover.
 
 export const filters = ['All', 'AI', 'Python', 'Java', 'Web']
 
 export const projects = [
+  {
+    slug: 'model-comparison',
+    title: 'Model Comparison',
+    description:
+      'The same task written as a prompt in four ways and given to different AI models, to see how much the prompt matters and how much the model does.',
+    categories: ['AI'],
+    tags: ['LLMs', 'Prompt engineering', 'Evaluation', 'Benchmarks'],
+    details:
+      "I picked four topics from my own life (coding, visual, product copy and project planning), used four prompt versions for each (one of my own, three written with Gemini) and ran them on five models, which gave me 80 outputs. I scored each one on five criteria and compared my averages with public benchmarks. Claude did best at code and writing, and ChatGPT at images. Better prompts helped weaker models most: DeepSeek's project plan went from 2.8 out of 5 with my short prompt to 4.6 with the most structured one. I could see the model names while scoring, so the results are one person's view. The repo lists the limits, along with costs and every prompt. I made it during the NEXA Fellowship.",
+    role: 'Solo project',
+    status: 'Live',
+    github: 'https://github.com/gozdekcr/model-comparison',
+    cover: { from: '#CFF3E4', to: '#6E2BD9', sprite: 'podium' },
+    image: null,
+  },
   {
     slug: 'pocky-app',
     title: 'Pocky',

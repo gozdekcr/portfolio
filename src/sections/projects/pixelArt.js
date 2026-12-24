@@ -155,6 +155,26 @@ export const SPRITES = {
     px(1, 12, 'w'); px(11, 12, 'w')
   }),
 
+  // podium (model comparison)
+  podium: [
+    '.......yy.......',
+    '.......yy.......',
+    '.....yyyyyy.....',
+    '......yyyy......',
+    '.....yy..yy.....',
+    '................',
+    '.....kkkkkk.....',
+    '.....kppppk.....',
+    '.ll..kppwpk.....',
+    '.ll..kpwwpk.....',
+    'kkkkkkppwpk.....',
+    'kmmmmkppwpk..oo.',
+    'kmmmmkppwpk..oo.',
+    'kmmmmkppppkkkkkk',
+    'kmmmmkppppkddddk',
+    'kkkkkkkkkkkkkkkk',
+  ],
+
   // piggy bank with a coin
   pig: [
     '.....kkk........',
