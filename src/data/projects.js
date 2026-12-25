@@ -20,6 +20,21 @@ export const filters = ['All', 'AI', 'Python', 'Java', 'Web']
 
 export const projects = [
   {
+    slug: 'app-popularity-predictor',
+    title: 'App Popularity Predictor',
+    description:
+      'My first machine learning project: can we guess whether an app will be popular before it is released?',
+    categories: ['AI', 'Python'],
+    tags: ['Python', 'scikit-learn', 'pandas', 'Machine learning'],
+    details:
+      "I used my cleaned Google Play data to guess whether an app reaches 1 million installs, looking only at what you know before release: category, size, price and content rating. I left out ratings and reviews, because they come after an app becomes popular and would give the answer away. I wrote down my guess first: category would matter the most. I was wrong. A decision tree that saw only the size got 70.0% right, category got 67.3%, and always saying \"not popular\" already gets 64.8%. Machine learning was new to me, so AI helped me with most of the code. The question and the decisions about the data are mine.",
+    role: 'Solo project',
+    status: 'Live',
+    github: 'https://github.com/gozdekcr/app-popularity-predictor',
+    cover: { from: '#FFD66B', to: '#6E2BD9', sprite: 'podium' },
+    image: null,
+  },
+  {
     slug: 'google-play-data-cleaning',
     title: 'Google Play Data Cleaning',
     description:
@@ -32,6 +47,21 @@ export const projects = [
     status: 'Live',
     github: 'https://github.com/gozdekcr/google-play-data-cleaning',
     cover: { from: '#7FE3B0', to: '#2A0E5C', sprite: 'bars' },
+    image: null,
+  },
+  {
+    slug: 'langgraph-study-planner',
+    title: 'LangGraph Study Planner',
+    description:
+      'A small test of LangGraph: it plans a finals week, asks for my approval and plans again if I want more time for a course.',
+    categories: ['Python'],
+    tags: ['Python', 'LangGraph', 'Workflow'],
+    details:
+      "I wanted to understand what LangGraph does, so I built a small planner without an AI model in it. LangGraph decides which step runs next, when to go back and when to stop and ask me. Then I broke it on purpose. Without a checkpointer it crashed only after I had answered, and with a missing edge it said \"Plan approved\" without making any plan. My conclusion: a simple Python loop would be enough for this job, and LangGraph makes more sense for long work with many steps.",
+    role: 'Solo project',
+    status: 'Live',
+    github: 'https://github.com/gozdekcr/langgraph-study-planner',
+    cover: { from: '#FF9EC7', to: '#5B2BB0', sprite: 'component' },
     image: null,
   },
   {
