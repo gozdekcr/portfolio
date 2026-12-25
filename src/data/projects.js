@@ -20,6 +20,21 @@ export const filters = ['All', 'AI', 'Python', 'Java', 'Web']
 
 export const projects = [
   {
+    slug: 'google-play-data-cleaning',
+    title: 'Google Play Data Cleaning',
+    description:
+      'A messy dataset of 10,841 Google Play app records cleaned with pandas, with a written reason for every decision.',
+    categories: ['Python'],
+    tags: ['Python', 'pandas', 'Data cleaning'],
+    details:
+      "My first data cleaning project. Only one of the 13 columns was a number, one app had a rating of 19 out of 5 because its values had moved one column to the left, and ROBLOX was in the table nine times. I fixed the types, moved the broken row back and kept one row per app, which left 9,660 apps. Without the repeated rows, the average number of installs dropped from 15.5 million to 7.8 million. When I did not know a value, I left it empty instead of making one up. The README lists every problem, what I did and why.",
+    role: 'Solo project',
+    status: 'Live',
+    github: 'https://github.com/gozdekcr/google-play-data-cleaning',
+    cover: { from: '#7FE3B0', to: '#2A0E5C', sprite: 'bars' },
+    image: null,
+  },
+  {
     slug: 'yolo-photo-detection',
     title: 'YOLO Photo Detection',
     description:

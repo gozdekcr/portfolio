@@ -39,4 +39,16 @@ export const experience = [
       { label: 'PR #308', href: 'https://github.com/orkunisitmak/clipboardline/pull/308' },
     ],
   },
+  {
+    org: 'roboflow/supervision',
+    role: 'Open Source Contributor',
+    period: 'Dec 2026',
+    points: [
+      'Noticed on my own photo that labels near the image edge were cut off or not visible',
+      'Opened PR #3463, which explains the fix in the docs (in review)',
+    ],
+    links: [
+      { label: 'PR #3463', href: 'https://github.com/roboflow/supervision/pull/3463' },
+    ],
+  },
 ]
